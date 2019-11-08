@@ -13,7 +13,10 @@
 # limitations under the License.
 # =========================================================================
 import sys
+
+import numpy as np
 import tensorflow as tf
+from tensorflow.python.ops import array_ops
 
 # from tensor2tensor.layers.common_attention import attention_bias_proximal
 # from tensor2tensor.layers.common_attention import _generate_relative_positions_embeddings, _relative_attention_inner
@@ -57,6 +60,27 @@ class Softplus(tf.keras.layers.Layer):
   def call(self, x):
     x = tf.clip_by_value(x, -self.exp_max, self.exp_max)
     return tf.keras.activations.softplus(x)
+
+# https://richzhang.github.io/antialiased-cnns/
+class Downsample1D(tf.keras.layers.Layer):
+  def __init__(self, filt_size=3, stride=2):
+    super(Downsample1D, self).__init__()
+    self.stride = stride
+
+    if filt_size == 3:
+      self.a = np.array([1., 2., 1.], dtype='float32')
+
+    self.a /= self.a.sum()
+
+  def build(self, input_shape):
+    k = np.tile(self.a[:,None,None], (1, input_shape[-1], 1))
+    k = np.expand_dims(k,0)
+    self.kernel = tf.constant(k)
+
+  def call(self, x):
+    x2 = tf.expand_dims(x,1)
+    o2 = tf.nn.depthwise_conv2d(x2, filter=self.kernel, strides=[1,1,self.stride,1], padding='SAME')
+    return array_ops.squeeze(o2, [1])
 
 
 class Attention(tf.keras.layers.Layer):

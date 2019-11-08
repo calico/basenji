@@ -128,7 +128,12 @@ def conv_block(inputs, filters=128, kernel_size=1, activation='relu', strides=1,
   if pool_size > 1:
     current = tf.keras.layers.MaxPool1D(
       pool_size=pool_size,
+      strides=1,
       padding='same')(current)
+
+    current = layers.Downsample1D(
+      filt_size=3,
+      stride=2)(current)
 
   return current
 

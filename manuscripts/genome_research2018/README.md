@@ -7,3 +7,5 @@
 *get_model.sh* - Download the saved TensorFlow model
 
 *get_data.sh* - Download the training/testing dataset (125 Gb)
+
+Model weights are released under the Apache License 2.0; see [Model weights license](../../README.md#model-weights-license).

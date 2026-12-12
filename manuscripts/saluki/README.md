@@ -17,3 +17,5 @@ All files in this [project](https://github.com/calico/basenji/tree/master/bin) d
 
 #### Note about *in silico* mutagensis (ISM) scores: 
 We mean-centered the ISM scores as a normalization for the four nucleotides at each position such that they sum to zero. The normalized ISM score at the reference nucleotide can be used as an importance score for that position.
+
+Model weights are released under the Apache License 2.0; see [Model weights license](../../README.md#model-weights-license).

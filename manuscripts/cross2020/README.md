@@ -12,3 +12,5 @@ Restore models using joblib.load.
 All 1000 Genomes variant scores for human and mouse available from https://console.cloud.google.com/storage/browser/basenji_barnyard/sad/human/ and https://console.cloud.google.com/storage/browser/basenji_barnyard/sad/mouse/.
 
 Autism variant scores available from https://console.cloud.google.com/storage/browser/basenji_barnyard/sad/autism/.
+
+Model weights are released under the Apache License 2.0; see [Model weights license](../../README.md#model-weights-license).

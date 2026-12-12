@@ -47,3 +47,4 @@ We recommend installing these dependencies via pip as well.
 
 Preparing training data and training models both follow the basenji syntax, albeit using *akita_data.py* and *akita_train.py*.
 
+Model weights are released under the Apache License 2.0; see [Model weights license](../../README.md#model-weights-license).

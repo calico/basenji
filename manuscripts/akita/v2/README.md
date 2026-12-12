@@ -11,3 +11,5 @@ The data directory has subdirectories for human and mouse, specifying the sequen
 The models directory has subdirectories for each training run with the index number specifying the fold held out as test. The index plus one modulo eight was held out as validation. The train subdirectory contains the saved models, with the suffix 0 specifying human and suffix 1 specifying mouse. You can also find test set metrics.
 
 Please reach out if these are useful to you, and/or you have questions about how to use them!
+
+Model weights are released under the Apache License 2.0; see [Model weights license](../../../README.md#model-weights-license).

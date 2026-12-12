@@ -85,6 +85,12 @@ Models and (links to) data studied in various manuscripts are available in the [
 
 
 ---------------------------------------------------------------------------------------------------
+### Model weights license
+
+Trained model weights distributed with or linked from this repository (including Basenji, Akita, AkitaV2, and Saluki models) are released under the Apache License 2.0, the same license as the code. If you use them, please cite the corresponding publication.
+
+
+---------------------------------------------------------------------------------------------------
 ### Documentation
 
 At this stage, Basenji is something in between personal research code and accessible software for wide use. The primary challenge is uncertainty in what the best role for this type of toolkit is going to be in functional genomics and statistical genetics. The computational requirements don't make it easy either. Thus, this package is under active development, and I encourage anyone to get in touch to relate your experience and request clarifications or additional features, documentation, or tutorials.
